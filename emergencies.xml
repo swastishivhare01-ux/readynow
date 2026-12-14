@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<emergencyDatabase>
+
+    <emergency id="E001" category="Fire">
+        <title>Fire Emergency</title>
+        <description>Fire can spread quickly and cause serious damage.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Stay calm and alert others.</step>
+            <step>Leave the building using a safe exit.</step>
+            <step>Do not use elevators.</step>
+            <step>Call emergency services from a safe location.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E002" category="Road Accident">
+        <title>Road Accident</title>
+        <description>A road accident may cause injuries and require immediate help.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Move to a safe place away from traffic.</step>
+            <step>Call emergency services.</step>
+            <step>Do not move an injured person unless there is immediate danger.</step>
+            <step>Wait for trained medical responders.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E003" category="Electric Shock">
+        <title>Electric Shock</title>
+        <description>Electric shock occurs when electricity passes through the body.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Do not touch the person while they are in contact with electricity.</step>
+            <step>Switch off the power if it is safe to do so.</step>
+            <step>Call emergency services.</step>
+            <step>Wait until the area is safe before approaching.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E004" category="Gas Leakage">
+        <title>Gas Leakage</title>
+        <description>Gas leakage can create a risk of fire or explosion.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Do not light matches or operate electrical switches.</step>
+            <step>Leave the affected area immediately.</step>
+            <step>Turn off the gas supply only if it is safe.</step>
+            <step>Call for help from a safe location.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E005" category="Heart Attack">
+        <title>Heart Attack</title>
+        <description>Chest discomfort, breathlessness and sweating can be warning signs.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Call emergency medical services immediately.</step>
+            <step>Help the person rest in a comfortable position.</step>
+            <step>Loosen tight clothing.</step>
+            <step>Follow the instructions given by emergency responders.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E006" category="Flood">
+        <title>Flood Emergency</title>
+        <description>Flooding can cause dangerous water levels and damage property.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Move to higher ground.</step>
+            <step>Avoid walking or driving through floodwater.</step>
+            <step>Stay away from electrical wires.</step>
+            <step>Follow official emergency instructions.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E007" category="Severe Bleeding">
+        <title>Severe Bleeding</title>
+        <description>Heavy bleeding requires urgent medical attention.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Call emergency medical services.</step>
+            <step>Use gloves or a clean barrier if available.</step>
+            <step>Apply firm, direct pressure to the wound.</step>
+            <step>Continue pressure until help arrives.</step>
+        </safetySteps>
+    </emergency>
+
+
+    <emergency id="E008" category="Stroke">
+        <title>Stroke Emergency</title>
+        <description>A stroke affects the brain and requires immediate medical attention.</description>
+        <emergencyNumber>112</emergencyNumber>
+        <safetySteps>
+            <step>Check for face drooping.</step>
+            <step>Check for weakness in one arm.</step>
+            <step>Check for difficulty speaking.</step>
+            <step>Call emergency medical services immediately.</step>
+        </safetySteps>
+    </emergency>
+
+</emergencyDatabase>

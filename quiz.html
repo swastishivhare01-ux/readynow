@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Test your emergency safety knowledge with the ReadyNow interactive quiz.">
+
+    <title>Safety Quiz | ReadyNow</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo">
+            Ready<span>Now</span>
+        </div>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="guides.html">Emergency Guides</a>
+            <a href="preparation.html">Preparation</a>
+            <a href="quiz.html" class="active">Safety Quiz</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <!-- PAGE BANNER -->
+        <section class="page-banner">
+
+            <p class="tagline">TEST YOUR KNOWLEDGE</p>
+
+            <h1>Emergency Safety Quiz</h1>
+
+            <p>
+                How prepared are you to handle an emergency?
+                Answer these questions and test your safety knowledge!
+            </p>
+
+        </section>
+
+
+        <!-- QUIZ INTRODUCTION -->
+        <section class="quiz-intro">
+
+            <h2>Are You Ready to Take the Challenge?</h2>
+
+            <p>
+                Answer all four questions carefully.
+                Choose one correct answer for each question
+                and submit your quiz to see your score.
+            </p>
+
+            <div class="quiz-info">
+
+                <div class="info-box">
+                    <span>04</span>
+                    <p>Questions</p>
+                </div>
+
+                <div class="info-box">
+                    <span>01</span>
+                    <p>Correct Answer Each</p>
+                </div>
+
+                <div class="info-box">
+                    <span>100%</span>
+                    <p>Maximum Score</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ FORM -->
+        <section class="quiz-section">
+
+            <form id="quizForm">
+
+                <!-- QUESTION 1 -->
+                <article class="question-card">
+
+                    <h3>Question 1</h3>
+
+                    <p>
+                        What is the single emergency response number
+                        in India?
+                    </p>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="101" required>
+                        101
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="108">
+                        108
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="112">
+                        112
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q1" value="100">
+                        100
+                    </label>
+
+                </article>
+
+
+                <!-- QUESTION 2 -->
+                <article class="question-card">
+
+                    <h3>Question 2</h3>
+
+                    <p>
+                        What should you do if you discover a fire
+                        inside a building?
+                    </p>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="hide" required>
+                        Hide inside a room.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="leave">
+                        Leave using a safe exit and raise the alarm.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="collect">
+                        Collect all your belongings first.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q2" value="lift">
+                        Use the lift to leave quickly.
+                    </label>
+
+                </article>
+
+
+                <!-- QUESTION 3 -->
+                <article class="question-card">
+
+                    <h3>Question 3</h3>
+
+                    <p>
+                        What should you do before touching a person
+                        who has received an electric shock?
+                    </p>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="water" required>
+                        Pour water on the person.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="touch">
+                        Immediately touch the person.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="power">
+                        Make sure the electricity is switched off
+                        or isolated safely.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q3" value="move">
+                        Pull the person away with bare hands.
+                    </label>
+
+                </article>
+
+
+                <!-- QUESTION 4 -->
+                <article class="question-card">
+
+                    <h3>Question 4</h3>
+
+                    <p>
+                        What is the best way to respond during
+                        an unexpected emergency?
+                    </p>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="panic" required>
+                        Panic and run without thinking.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="ignore">
+                        Ignore the situation.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="share">
+                        Share unverified information.
+                    </label>
+
+                    <label class="quiz-option">
+                        <input type="radio" name="q4" value="calm">
+                        Stay calm and follow safety instructions.
+                    </label>
+
+                </article>
+
+
+                <!-- SUBMIT BUTTON -->
+                <div class="quiz-buttons">
+
+                    <button type="submit" class="btn">
+                        Submit Quiz
+                    </button>
+
+                    <button type="button" id="retryQuiz" class="btn retry-btn" hidden>
+                        Try Again
+                    </button>
+
+                </div>
+
+            </form>
+
+
+            <!-- QUIZ RESULT -->
+            <div id="quizResult" class="quiz-result"
+                aria-live="polite">
+            </div>
+
+        </section>
+
+
+        <!-- MOTIVATION SECTION -->
+        <section class="quiz-message">
+
+            <h2>Knowledge Can Save Lives!</h2>
+
+            <p>
+                Learning emergency safety is the first step
+                towards protecting yourself and others.
+            </p>
+
+            <a href="guides.html" class="btn">
+                Explore Emergency Guides
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <p>
+            © 2026 ReadyNow | Emergency Preparedness Website
+        </p>
+
+        <p>
+            Educational information only.
+            Follow official emergency instructions.
+        </p>
+
+    </footer>
+
+
+    <!-- EXTERNAL JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | ReadyNow</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Ready<span>Now</span></div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="guides.html">Emergency Guides</a></li>
+                <li><a href="preparation.html">Preparation</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- PAGE BANNER -->
+    <section class="page-banner">
+        <h1>Contact Us</h1>
+        <p>We're here to help you stay informed and prepared.</p>
+    </section>
+
+
+    <!-- INTRODUCTION -->
+    <section class="contact-intro">
+        <h2>Get in Touch</h2>
+        <p>
+            Have a question, suggestion, or feedback?
+            We would love to hear from you.
+            Your feedback helps us improve ReadyNow.
+        </p>
+    </section>
+
+
+    <!-- CONTACT INFORMATION -->
+    <section class="contact-section">
+
+        <div class="contact-info">
+
+            <div class="contact-card">
+                <div class="contact-icon">📍</div>
+                <h3>Our Location</h3>
+                <p>Gwalior, Madhya Pradesh, India</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">📞</div>
+                <h3>Emergency Helpline</h3>
+                <p>112 – National Emergency Number</p>
+            </div>
+
+            <div class="contact-card">
+                <div class="contact-icon">✉️</div>
+                <h3>Email</h3>
+                <p>readynow@example.com</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEEDBACK FORM -->
+    <section class="contact-form-section">
+
+        <div class="form-container">
+
+            <h2>Send Us Your Feedback</h2>
+
+            <p>
+                Fill out the form below to share your thoughts
+                or suggestions.
+            </p>
+
+            <form id="contactForm" novalidate>
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                        minlength="2">
+                </div>
+
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input
+                        type="text"
+                        id="subject"
+                        name="subject"
+                        placeholder="Enter subject"
+                        required>
+                </div>
+
+
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="5"
+                        placeholder="Write your message here..."
+                        required
+                        minlength="10"></textarea>
+                </div>
+
+
+                <button type="submit" class="submit-btn">
+                    Send Message
+                </button>
+
+                <p id="formResult" aria-live="polite"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- EMERGENCY REMINDER -->
+    <section class="emergency-reminder">
+        <h2>Remember: Safety Comes First!</h2>
+
+        <p>
+            In an immediate emergency in India, call 112
+            and follow instructions from emergency responders.
+        </p>
+
+        <a href="guides.html" class="btn">
+            Explore Safety Guides
+        </a>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 ReadyNow | Be Prepared. Stay Safe. Save Lives.
+        </p>
+
+        <p>
+            An educational project on emergency preparedness.
+        </p>
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
